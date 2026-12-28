@@ -7,7 +7,101 @@ body {
     padding-top: 200px;
     text-align: center;
 }
+/* DEMO CARD APPLICATION */
+.card-application {
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+  border-radius: 24px;
+  border: 1px solid rgba(61, 220, 255, 0.2);
+  background: linear-gradient(
+    135deg,
+    rgba(15, 38, 75, 0.95),
+    rgba(4, 18, 42, 0.98)
+  );
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
 
+.card-application h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.card-application p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.demo-bank-card {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  min-height: 220px;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #102b50, #07152d 70%);
+  border: 1px solid rgba(61, 220, 255, 0.3);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.demo-bank-card::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  right: -90px;
+  top: -100px;
+  border-radius: 50%;
+  border: 1px solid rgba(61, 220, 255, 0.15);
+  box-shadow: 0 0 0 25px rgba(61, 220, 255, 0.03),
+              0 0 0 50px rgba(61, 220, 255, 0.02);
+}
+
+.demo-card-chip {
+  width: 42px;
+  height: 32px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #d9e5ef, #8299ad);
+  margin-top: 24px;
+}
+
+.demo-card-number {
+  font-size: 19px;
+  letter-spacing: 4px;
+  margin-top: 22px;
+  color: #e2e8f0;
+}
+
+.demo-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 18px;
+  font-size: 11px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.apply-btn {
+  display: inline-block;
+  padding: 13px 25px;
+  border-radius: 10px;
+  color: #04122a;
+  font-weight: 700;
+  background: linear-gradient(90deg, #3ddcff, #0a84ff);
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.apply-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(61, 220, 255, .2);
+}
 .secret-text {
   text-align: center;
   font-size: 2rem;
