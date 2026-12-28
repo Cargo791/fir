@@ -111,8 +111,8 @@ app.post("/login", (req, res) => {
   const { username, password } = req.body;
 
   if (
-    username === "helpmegod3612@gmail.com" &&
-    password === "Williams755@"
+    username === "Jonesmarkf001@gmail.com" &&
+    password === "Strong@4044"
   ) {
     req.session.user_email = username;
     return res.redirect("/secrets");
