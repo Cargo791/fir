@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Payment</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 350px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #09265b;
+            text-align: center;
+        }
+
+        .details {
+            background: #f4f6fa;
+            padding: 18px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .amount {
+            color: #d4a017;
+            font-size: 28px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        button {
+            background: #09265b;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            width: 100%;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>First National Bank</h2>
+
+    <h3>Make Your Card Payment</h3>
+
+    <p class="amount">₦5,000</p>
+
+    <p>Transfer the application fee to the account below:</p>
+
+    <div class="details">
+
+        <p><strong>Bank Name:</strong> FIRST NATIONAL BANK</p>
+
+        <p><strong>Account Name:</strong> Jones Mark</p>
+
+        <p><strong>Account Number:</strong> 73017038029</p>
+
+        <p><strong>Amount:</strong> $1,500</p>
+
+    </div>
+
+    <form action="/card-payment-confirmation" method="POST">
+
+        <button type="submit">I Have Made Payment</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
